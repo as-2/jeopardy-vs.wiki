@@ -10,4 +10,4 @@ I will link the Google Docs to the (hopefully) most updated Arduino files used t
 TODO: i will add in images (and maybe even a diagram if I get to it lol) of the wiring
 * Here is the one for the buzzer with the LED strip: https://docs.google.com/document/d/1mRxtU0cb7kYweCQ_4uweWFoV3t5gJnBhdwTzHiq59Fo/edit?usp=sharing
 
-* And here is the one for when you just have LED:
+* And here is the one for when you just have a single, multicolored LED: https://docs.google.com/document/d/1QDrBe4nqCAJx0KL2dYHY_Kx2qDvggehvSRj5WXOfVSo/edit?usp=sharing
