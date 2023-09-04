@@ -1,6 +1,8 @@
 ## September 4
 I have downloaded the extension called "Serial Monitor", which allows me to view the serial from VS Code, but I'm not sure if my code is able to read this output, so I need to do more research on what exactly the capabilities of this extension are.
 
+Added trial-arduino-comm, which is able to receive data when a button is pressed via the Serial Port, but the data is transmitted as unreadable arrays and weird bits and stuff, so I now am going to try using the parser again.
+
 ## September 1
 I finally downloaded Node.js because it seemed necessary in order to communicate with the Serial port (for the Arduino). However, it seems like with one Javascript file, I can only either communicate with the local server OR Node.js, so I'm not too sure what I'm going to do about that yet.
 
