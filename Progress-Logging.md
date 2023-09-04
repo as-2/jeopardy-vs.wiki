@@ -1,6 +1,15 @@
 # CONTENTS
-* August 19 (initial)
-* August 29
+
+### September 4
+I have downloaded the extension called "Serial Monitor", which allows me to view the serial from VS Code, but I'm not sure if my code is able to read this output, so I need to do more research on what exactly the capabilities of this extension are.
+
+### September 1
+I finally downloaded Node.js because it seemed necessary in order to communicate with the Serial port (for the Arduino). However, it seems like with one Javascript file, I can only either communicate with the local server OR Node.js, so I'm not too sure what I'm going to do about that yet.
+
+### August 29
+**MOVED!!** somewhere between the last post and this one, I moved this to jeopardy-vs, since I also moved this whole program from Pycharm to VS Code, as there is just zero Python going on here, and VS Code is much nicer with the language that I am using. This wiki is nice and has some content on it tho. Will have to copy stuff over. 
+
+Anywho I'm trying to actually have it present 5 random clues, so I asked ChatGPT since I'm quite horrible at Javascript, but it would just run and keep running and make Chrome freeze (fetchRandomCategories1). So instead I started making changes to it (fetchRandomCategories2). And also tried to use price values by just assigning them in ascending order. Anywho, now I'm trying to run the original method function thing and it won't even work. At first I had to add `mode: 'no-cors'`, but now it just says that my call is invalid or something in the fetch call itself. So I'm going to go back and make sure I didn't change anything about the original fetchCategories cuz I want _something_ to work!
 
 ### August 19
 I simply add the desired url end to see what I want.
@@ -19,14 +28,3 @@ CHANGES I'M MAKING TO THE REFERENCE VIDEO
 * adding score display for all three players
 * instead a text box for answer input, there will just be 7 buttons for the host to use (2 for each contestant if one of them got it correct/incorrect, as well as 1 button if no one responds
 * ACTUALLY DISPLAY the category while also displaying the question lmao
-
-### August 29
-**MOVED!!** somewhere between the last post and this one, I moved this to jeopardy-vs, since I also moved this whole program from Pycharm to VS Code, as there is just zero Python going on here, and VS Code is much nicer with the language that I am using. This wiki is nice and has some content on it tho. Will have to copy stuff over. 
-
-Anywho I'm trying to actually have it present 5 random clues, so I asked ChatGPT since I'm quite horrible at Javascript, but it would just run and keep running and make Chrome freeze (fetchRandomCategories1). So instead I started making changes to it (fetchRandomCategories2). And also tried to use price values by just assigning them in ascending order. Anywho, now I'm trying to run the original method function thing and it won't even work. At first I had to add `mode: 'no-cors'`, but now it just says that my call is invalid or something in the fetch call itself. So I'm going to go back and make sure I didn't change anything about the original fetchCategories cuz I want _something_ to work!
-
-### September 1
-I finally downloaded Node.js because it seemed necessary in order to communicate with the Serial port (for the Arduino). However, it seems like with one Javascript file, I can only either communicate with the local server OR Node.js, so I'm not too sure what I'm going to do about that yet.
-
-### September 4
-I have downloaded the extension called "Serial Monitor", which allows me to view the serial from VS Code, but I'm not sure if my code is able to read this output, so I need to do more research on what exactly the capabilities of this extension are.
