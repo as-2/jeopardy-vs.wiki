@@ -1,5 +1,3 @@
-# CONTENTS
-
 ### September 4
 I have downloaded the extension called "Serial Monitor", which allows me to view the serial from VS Code, but I'm not sure if my code is able to read this output, so I need to do more research on what exactly the capabilities of this extension are.
 
